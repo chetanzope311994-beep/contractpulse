@@ -1,0 +1,15 @@
+[project]
+name = "contractpulse"
+version = "1.0.0"
+description = "Learns the shape of JSON APIs and warns when a change would break the code that uses them."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "ASYNC"]
